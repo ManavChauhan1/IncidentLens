@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pymupdf
+python-docx
+pillow
+pytesseract
+python-dotenv
